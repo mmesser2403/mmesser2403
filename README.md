@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Azure_ML-0078D4?logo=microsoftazure&logoColor=white" alt="Azure ML">
 </p>
 
-I'm finishing my M.S. in Data Science at UNC Wilmington, with a background in psychology research. I like finding the signal in messy, real-world data, from Medicare claims to loan portfolios to app reviews, and explaining it in a way people can act on.
+I'm finishing my M.S. in Data Science at UNC Wilmington, with a background in psychology research. I like turning messy, real-world data into answers people can use.
 
 ---
 
