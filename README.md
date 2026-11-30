@@ -1,14 +1,31 @@
-# Hi, I'm Michelle 👋
+<h1 align="center">Michelle Messer</h1>
 
-I'm finishing my **M.S. in Data Science at UNC Wilmington** (Analytics & Machine Learning, Dec 2026). My background is in psychology research, and I'm most interested in **healthcare data science** and **risk modeling**: finding the signal in messy, real-world data and explaining it in a way people can act on.
+<p align="center">
+  <b>Data Science</b> · M.S. Data Science, UNC Wilmington (Dec 2026) · Wilmington, NC
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-michellemesser-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/michellemesser)
-[![Email](https://img.shields.io/badge/Email-m.messer.1243%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:m.messer.1243@gmail.com)
-![Location](https://img.shields.io/badge/Wilmington%2C%20NC-555?style=flat&logo=googlemaps&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/michellemesser"><img src="https://img.shields.io/badge/LinkedIn-michellemesser-0F4C5C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:m.messer.1243@gmail.com"><img src="https://img.shields.io/badge/Email-m.messer.1243@gmail.com-1A7F8E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/SAS-0766D1" alt="SAS">
+  <img src="https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white" alt="Tableau">
+  <img src="https://img.shields.io/badge/Azure_ML-0078D4?logo=microsoftazure&logoColor=white" alt="Azure ML">
+</p>
+
+I'm finishing my M.S. in Data Science at UNC Wilmington, with a background in psychology research. I'm most interested in **healthcare data science** and **risk modeling**: finding the signal in messy, real-world data and explaining it in a way people can act on.
 
 ---
 
-## ⭐ Featured: Finding Unusual Medicare Prescribers
+## Featured project: Finding Unusual Medicare Prescribers
 
 <a href="https://github.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection"><img src="https://raw.githubusercontent.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection/main/assets/banner.png" alt="Finding Unusual Medicare Prescribers" width="100%"></a>
 
@@ -25,13 +42,17 @@ I'm finishing my **M.S. in Data Science at UNC Wilmington** (Analytics & Machine
 - Automated Databricks job reruns the validation every month as OIG adds exclusions, feeding a live Tableau dashboard
 - No prescriber names, NPIs, or locations published
 
-`Python` `Databricks` `scikit-learn` `SHAP` `Tableau` `CMS Part D` `OIG LEIE`
+<p>
+  <a href="https://github.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection"><img src="https://img.shields.io/badge/Repository-GitHub-0F4C5C?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
+  <a href="https://public.tableau.com/app/profile/michelle.messer2966/viz/MedicarePartDPrescriberAnomalyDetection/Results"><img src="https://img.shields.io/badge/Live_dashboard-Tableau_Public-1A7F8E?style=for-the-badge&logo=tableau&logoColor=white" alt="Live dashboard"></a>
+  <a href="https://github.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection/blob/main/report/Final_Report.pdf"><img src="https://img.shields.io/badge/Final_report-PDF-E76F51?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Final report"></a>
+</p>
 
-**[Repo](https://github.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection)** · **[Live dashboard](https://public.tableau.com/app/profile/michelle.messer2966/viz/MedicarePartDPrescriberAnomalyDetection/Results)** · **[Final report](https://github.com/medicare-anomaly-lab/medicare-prescriber-anomaly-detection/blob/main/report/Final_Report.pdf)** · built with Jacob Woodard
+Built with Jacob Woodard.
 
 ---
 
-## 📌 More projects
+## Other projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -43,7 +64,7 @@ I'm finishing my **M.S. in Data Science at UNC Wilmington** (Analytics & Machine
 
 ---
 
-## 💼 Experience
+## Experience
 
 - **Live Oak Bank**, Graduate Practicum: SBA loan portfolio risk analytics
 - **Predicate AI Labs**, ML Intern: machine learning on de-identified medical data
@@ -52,7 +73,7 @@ I'm finishing my **M.S. in Data Science at UNC Wilmington** (Analytics & Machine
 
 ---
 
-## 🛠 Skills
+## Skills
 
 **Languages:** Python (pandas, NumPy, Matplotlib, Seaborn) · SQL · SAS · R · SPSS  
 **ML / AI:** scikit-learn · TensorFlow · PyTorch · CNNs · NLP · anomaly detection (Isolation Forest, LOF) · SHAP · survival analysis · LLM agents  
@@ -61,7 +82,7 @@ I'm finishing my **M.S. in Data Science at UNC Wilmington** (Analytics & Machine
 
 ---
 
-## 🎓 Education
+## Education
 
 - **M.S. Data Science**, UNC Wilmington, *Expected Dec 2026* · GPA 4.0
 - **B.A. Psychology, Summa Cum Laude**, UNC Wilmington, *Dec 2024* · GPA 3.92
